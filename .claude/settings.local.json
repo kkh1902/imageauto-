@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(ls:*)",
+      "Bash(mv:*)",
+      "Bash(python run:*)",
+      "Bash(rm:*)",
+      "Bash(pip install:*)",
+      "Bash(python test_imagefx_prompt.py)",
+      "Bash(python test:*)",
+      "Bash(mkdir:*)",
+      "Bash(python:*)",
+      "Bash(taskkill:*)",
+      "Bash(pyinstaller:*)",
+      "Bash(VolleyballAI.exe)",
+      "Bash(start /wait \"C:\\DEV\\auto\\danceauto\\dist\\VolleyballAI.exe\")",
+      "Bash(\"C:\\DEV\\auto\\danceauto\\dist\\VolleyballAI.exe\")",
+      "Bash(\"C:\\DEV\\auto\\danceauto\\dist\\VolleyballAI_Debug.exe\")",
+      "Bash(\"C:\\DEV\\auto\\danceauto\\dist\\VolleyballAI_Fixed.exe\")",
+      "Bash(del \"C:\\DEV\\auto\\danceauto\\dist\\VolleyballAI.exe\")",
+      "Bash(git init:*)",
+      "Bash(git remote add:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": []
+  }
+}

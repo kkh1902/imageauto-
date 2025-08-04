@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+selenium_profile/
+*.pkl
+*.cookie
+*.session
+
+# Logs
+*.log
+chrome_debug.log
+
+# Build artifacts
+*.exe
+*.spec
+build/
+dist/
+
+# Downloads and temp files
+downloads/
+temp/
+tmp/
+
+# Sensitive files
+google_cookies.pkl
+cookies.pkl
+session.pkl
